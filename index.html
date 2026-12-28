@@ -45,7 +45,7 @@
   nav a{text-decoration:none; color:var(--ink-muted);}
   nav a:hover{color:var(--ink);}
 
-  .hero{padding:64px 0 48px; border-bottom:1px solid var(--hair);}
+  .hero{padding-block:64px 48px; border-bottom:1px solid var(--hair);}
   .eyebrow{
     font-family:'Inter', sans-serif;
     font-size:12.5px;
@@ -156,10 +156,34 @@
   footer a{text-decoration:none; color:var(--ink-muted);}
   footer a:hover{color:var(--ink);}
 
+  /* Keep content within its column at narrow widths. */
+  .repo > div:first-child{min-width:0; overflow-wrap:anywhere;}
+  footer > .wrap{width:100%;}
+
   @media (max-width:736px){
-    nav{gap:16px; font-size:13px;}
-    .facts div{grid-template-columns:1fr;}
-    .repo{flex-direction:column; align-items:flex-start;}
+    .wrap{padding-inline:18px;}
+    header{padding:14px 0;}
+    .header-row{flex-direction:column; align-items:flex-start; gap:5px;}
+    nav{flex-wrap:wrap; gap:0 18px; font-size:14px;}
+    nav a{display:inline-flex; align-items:center; min-height:40px;}
+    .hero{padding-block:38px 30px;}
+    .hero-sub{font-size:16px;}
+    section{padding-block:32px;}
+    .facts div{grid-template-columns:minmax(0,1fr); gap:4px;}
+    .repo{flex-direction:column; align-items:flex-start; gap:8px;}
+    .repo > div{max-width:100%;}
+    .repo-links{flex-wrap:wrap; white-space:normal;}
+    .repo-links a{display:inline-flex; align-items:center; min-height:32px;}
+    footer{padding-block:24px;}
+  }
+
+  @media (max-width:360px){
+    .wrap{padding-inline:16px;}
+    .hero-cta .btn{width:100%; text-align:center;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
   }
 </style>
 </head>
@@ -329,16 +353,15 @@
 <div class="repo-links"><a href="https://github.com/donvoorhies/d3c-native">Code</a><a href="https://donvoorhies.github.io/d3c-native/">Microsite</a></div>
  </div>
       </div>
-    </div>
-  <div class="repo-group">
-<h3>Educational Resources &amp; AI Methodology</h3>
-<div class="repo">
-<div><span class="repo-name">The AI App Development Cookbook</span><span class="repo-desc">App Dev (Android + iOS)</span></div>
-<div class="repo-links"><a href="https://github.com/donvoorhies/app_cookbook">Github-repo</a><a href="https://donvoorhies.github.io/app_cookbook/">Microsite</a></div>
- </div>
 
+      <div class="repo-group">
+        <h3>Educational Resources &amp; AI Methodology</h3>
+        <div class="repo">
+          <div><span class="repo-name">The AI App Development Cookbook</span><span class="repo-desc">App Dev (Android + iOS)</span></div>
+          <div class="repo-links"><a href="https://github.com/donvoorhies/app_cookbook">Github-repo</a><a href="https://donvoorhies.github.io/app_cookbook/">Microsite</a></div>
+        </div>
+      </div>
     </div>
-
   </section>
 
   <section id="interests-section">
