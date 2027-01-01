@@ -1,5 +1,5 @@
 Sitemap: https://donvoorhies.github.io/sitemap.xml
 User-agent: *
 Disallow: /wp-admin/
-Disallow: /readme.md
+Disallow: /README.md
 Disallow: /refer/
