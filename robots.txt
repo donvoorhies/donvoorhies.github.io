@@ -1,12 +1,5 @@
-Sitemap: https://don.voorhies.dk/sitemap.xml
+Sitemap: https://donvoorhies.github.io/sitemap.xml
 User-agent: *
 Disallow: /wp-admin/
-Disallow: /readme.html
+Disallow: /readme.md
 Disallow: /refer/
- 
-Sitemap: https://don.voorhies.dk/sitemap-post.xml
-Sitemap: https://don.voorhies.dk/sitemap-page.xml
-Sitemap: https://don.voorhies.dk/sitemap-image.xml
-Sitemap: https://don.voorhies.dk/sitemap-saswp.xml
-Sitemap: https://don.voorhies.dk/sitemap-category.xml
-Sitemap: https://don.voorhies.dk/sitemap-tag.xml
